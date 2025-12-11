@@ -1,0 +1,1 @@
+// A simple and modern weather application that provides real-time weather details for any city in the world.
